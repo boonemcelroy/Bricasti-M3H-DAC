@@ -135,7 +135,7 @@ The parts list is at the top of [Circuit.h](Source/Circuit.h), with the origin o
 
 - The Windows VST3 was loaded in a small test host under Wine, and the Linux VST3 in the same host and in pluginval at its strictest level. The host test runs at 44.1 to 384 kHz.
 - It has **not** been run in Pyramix or any other commercial DAW, or on a real Windows machine.
-- The macOS build has not been tried.
+- The macOS version compiles on GitHub's Mac runner, for Apple silicon and Intel. It has not been loaded in a DAW.
 - The Windows plugin was cross-compiled with JUCE 7.0.12. The Linux plugin, and any build with the default settings, uses JUCE 8.0.4.
 
 ## Build from source
@@ -168,7 +168,8 @@ To repeat the measurements: `cmake --build build --config Release --target rende
 ## Licences
 
 - **This project's own code and artwork:** no licence has been chosen yet.
-- **JUCE:** version 8 is available under the AGPLv3 or a commercial JUCE licence. Version 7 has [its own terms](https://github.com/juce-framework/JUCE/blob/7.0.12/LICENSE.md). Check them before distributing or selling builds.
+- **JUCE:** version 8 is available under the AGPLv3 or a commercial JUCE licence. Version 7 has [its own terms](https://github.com/juce-framework/JUCE/blob/7.0.12/LICENSE.md). The Linux build here uses version 8 and the Windows build version 7.0.12. Check the terms before distributing or selling builds.
+- **Steinberg VST3 SDK:** GPLv3, or a licence agreement signed with Steinberg.
 - **Instrument Sans and Jura typefaces:** SIL Open Font Licence, in [Panel/fonts](Panel/fonts).
 
 ## Changes

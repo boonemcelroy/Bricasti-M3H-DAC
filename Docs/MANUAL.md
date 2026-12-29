@@ -53,7 +53,7 @@ Copy the `wavRely Esco.vst3` folder to `~/.vst3` and rescan.
 
 **macOS**
 
-Install Xcode and [CMake](https://cmake.org/download), download this repository, then double-click `build-mac.command`. It builds and installs both formats for your user account. This build has not been tried on a Mac.
+Install Xcode and [CMake](https://cmake.org/download), download this repository, then double-click `build-mac.command`. It builds and installs both formats for your user account. The code compiles on GitHub's Mac runner, but the result has not been tried in a DAW.
 
 **Removing it**
 
@@ -205,6 +205,6 @@ Where each figure comes from, and which are assumptions, is listed in the [READM
 
 ## 13. Known limits
 
-- Tested in a small test host at 44.1 to 384 kHz, on Linux and under Wine. **Not yet tested** in Pyramix or any other commercial DAW, on a real Windows computer or on a Mac.
+- Tested in a small test host at 44.1 to 384 kHz, on Linux and under Wine. **Not yet tested** in Pyramix or any other commercial DAW, on a real Windows computer or in use on a Mac.
 - The op-amp type is taken from Bricasti's M1, and most resistor and capacitor values are chosen to match measurements, because no schematic is public.
 - LCD-5 measurements are unreliable above about 9 kHz, so the model uses a smooth shelf there.

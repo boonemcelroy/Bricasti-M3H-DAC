@@ -135,7 +135,7 @@ The parts list is at the top of [Circuit.h](Source/Circuit.h), with the origin o
 
 - The Windows VST3 was loaded in a small test host under Wine, and the Linux VST3 in the same host and in pluginval at its strictest level. The host test runs at 44.1 to 384 kHz.
 - It has **not** been run in Pyramix or any other commercial DAW, or on a real Windows machine.
-- The macOS version compiles on GitHub's Mac runner, for Apple silicon and Intel. It has not been loaded in a DAW.
+- The macOS version compiles on GitHub's Mac runner. The build is configured for both Apple silicon and Intel, which has not been confirmed on the result. It has not been loaded in a DAW.
 - The Windows plugin was cross-compiled with JUCE 7.0.12. The Linux plugin, and any build with the default settings, uses JUCE 8.0.4.
 
 ## Build from source
